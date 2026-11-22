@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+  <defs><clipPath id="m"><rect width="108" height="108" rx="18"/></clipPath></defs>
+  <g clip-path="url(#m)"><svg viewBox="0 0 108 108" width="108" height="108">
+  <defs><radialGradient id="g" cx=".5" cy=".42" r=".7"><stop offset="0" stop-color="#b94a30"/><stop offset=".6" stop-color="#7a2d1d"/><stop offset="1" stop-color="#3f160d"/></radialGradient></defs>
+  <rect width="108" height="108" fill="url(#g)"/>
+  <circle cx="54" cy="54" r="40" fill="none" stroke="#c98f2e" stroke-opacity=".35" stroke-width="1.2" stroke-dasharray="2 3"/>
+</svg>
+  <g transform="translate(54 54) scale(1.08) translate(-54 -52)"><svg viewBox="0 0 108 108" width="108" height="108">
+  <defs>
+    <linearGradient id="br" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6d27a"/><stop offset=".45" stop-color="#d79a35"/><stop offset="1" stop-color="#8a5418"/>
+    </linearGradient>
+    <linearGradient id="br2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9b553"/><stop offset="1" stop-color="#7d4a14"/>
+    </linearGradient>
+    <linearGradient id="pl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff4dc"/><stop offset="1" stop-color="#e3cfa6"/>
+    </linearGradient>
+    <pattern id="gr" width="4.2" height="4.2" patternUnits="userSpaceOnUse" x="1" y="1">
+      <rect width="4.2" height="4.2" fill="#c98f2e"/><circle cx="2.1" cy="2.1" r="1.35" fill="#1d1410"/>
+    </pattern>
+  </defs>
+  <!-- penacho -->
+  <path d="M41 40 C40 26 46 17 54 15 C62 17 68 26 67 40 Z" fill="url(#pl)" stroke="#5a2a14" stroke-width="1.2"/>
+  <path d="M47 38 C47 28 50 21 54 18 M54 38 V18 M61 38 C61 28 58 21 54 18" stroke="#b9a27a" stroke-width="1" fill="none"/>
+  <!-- calota -->
+  <path d="M34 56 C34 40 42 34 54 34 C66 34 74 40 74 56 Z" fill="url(#br)" stroke="#5a3010" stroke-width="1.4"/>
+  <path d="M54 34 V56" stroke="#8a5418" stroke-width="2"/>
+  <!-- ala ancha -->
+  <path d="M22 59 C30 52 78 52 86 59 C78 65 30 65 22 59 Z" fill="url(#br2)" stroke="#5a3010" stroke-width="1.4"/>
+  <!-- visera de rejilla -->
+  <path d="M39 60 H69 V74 C69 84 62 89 54 89 C46 89 39 84 39 74 Z" fill="url(#gr)" stroke="#5a3010" stroke-width="2"/>
+  <path d="M39 60 H69" stroke="#f6d27a" stroke-width="1.2"/>
+  <!-- refuerzo central y remaches -->
+  <path d="M54 60 V89" stroke="#d79a35" stroke-width="2.4"/>
+  <circle cx="30" cy="59" r="1.3" fill="#fff0c8"/><circle cx="78" cy="59" r="1.3" fill="#fff0c8"/>
+  <circle cx="42" cy="47" r="1.1" fill="#fff0c8"/><circle cx="66" cy="47" r="1.1" fill="#fff0c8"/>
+</svg></g></g></svg>
